@@ -4,13 +4,14 @@ alsa-utils
 amd-ucode
 android-tools
 antigravity-cli
-apparmor.d
 archlinuxcn-keyring
 archlinuxcn-mirrorlist-git
 authenticator
 base
 base-devel
+bettbox-bin
 bluez
+bottles
 brave-origin-bin
 btrfs-assistant
 btrfs-progs
@@ -29,9 +30,7 @@ cachyos-snapper-support
 cachyos-v4-mirrorlist
 chezmoi
 clang
-clash-verge-rev
 cmake
-cursor-cli
 diffutils
 dosfstools
 dua-cli
@@ -42,7 +41,6 @@ fcitx5-rime
 fd
 foot
 freerdp
-fvm
 git
 github-cli
 gnome-text-editor
@@ -50,8 +48,8 @@ gpu-screen-recorder
 gtk4-layer-shell
 inter-font
 iperf3
+kazumi-bin
 less
-libreoffice-fresh-zh-cn
 libva-nvidia-driver
 limine
 limine-mkinitcpio-hook
@@ -69,10 +67,13 @@ mangohud
 meld
 mesa-utils
 micro
+mingw-w64-gcc
+mise
 mission-center
 mkinitcpio
 modprobed-db
 mold
+mpvpaper
 networkmanager
 noctalia-greeter
 noto-fonts-cjk

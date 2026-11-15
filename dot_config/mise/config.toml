@@ -1,10 +1,9 @@
 [tools]
-rust = "stable"
+go = "latest"
 usage = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["rust"]
-auto_update = true
 
 [settings.rust]
 cargo_home = "/home/origuchi/.local/share/cargo"

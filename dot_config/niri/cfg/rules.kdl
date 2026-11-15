@@ -43,3 +43,8 @@
           // blur false
         }
     }
+
+    layer-rule {
+        match namespace="^mpvpaper$"
+        place-within-backdrop true
+    }
