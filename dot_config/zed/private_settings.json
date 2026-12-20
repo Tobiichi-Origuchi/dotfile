@@ -44,7 +44,7 @@
   "theme": {
     "mode": "dark",
     "light": "One Dark Pro",
-    "dark": "Nord Dark",
+    "dark": "Tomorrow Night",
   },
   "lsp": {
     "dart": {
